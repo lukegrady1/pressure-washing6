@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Knockout Pro Wash
+
+A boxing-themed (“knockout clean”) marketing website template for an exterior
+cleaning / pressure-washing business, built with **Next.js (App Router) +
+TypeScript + Tailwind CSS v4**.
+
+![Knockout Pro Wash homepage hero](public/hero-preview.png)
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view it.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Other scripts:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build   # production build
+npm start       # serve the production build
+npm run lint    # ESLint
+```
 
-## Learn More
+## Tech stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Next.js 16** (App Router, Turbopack)
+- **TypeScript** throughout — no `any`
+- **Tailwind CSS v4** — brand tokens defined via `@theme` in `src/app/globals.css`
+- **next/font** — Bebas Neue (display) + Poppins (body)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+  app/                  routes: / (home), /services, /about,
+                        /service-areas, /reviews, /faqs, /contact
+  components/           typed section + UI components
+  lib/content.ts        all site copy & data (single source of truth)
+public/images/          branded SVG placeholder imagery
+```
 
-## Deploy on Vercel
+## Customizing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Business details, services, reviews, FAQs, packages, service areas** all live
+  in `src/lib/content.ts` — edit there to rebrand for a real client.
+- **Colors, fonts, radii** are defined in the `@theme` block of
+  `src/app/globals.css`.
+- Replace the SVG placeholders in `public/images/` with real photography.
+- The estimate form (`src/components/EstimateForm.tsx`) has no backend wired up;
+  see the `// TODO` to connect a form service or API route.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deploy
+
+Deploys cleanly to [Vercel](https://vercel.com/new) or any Node host. See the
+[Next.js deployment docs](https://nextjs.org/docs/app/building-your-application/deploying).
