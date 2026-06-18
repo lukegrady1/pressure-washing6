@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="House washing illustration">
+  <rect width="600" height="400" fill="#23565e"/>
+  <!-- sky glow -->
+  <circle cx="500" cy="80" r="120" fill="#2f6770" opacity="0.6"/>
+  <!-- house body -->
+  <rect x="120" y="150" width="360" height="200" fill="#f4f4f4"/>
+  <!-- roof -->
+  <path d="M100 150 L300 70 L500 150 Z" fill="#01333b"/>
+  <!-- door -->
+  <rect x="280" y="250" width="60" height="100" fill="#1a4c54"/>
+  <!-- windows -->
+  <rect x="160" y="190" width="70" height="60" fill="#c5d1c9"/>
+  <rect x="370" y="190" width="70" height="60" fill="#c5d1c9"/>
+  <!-- soft-wash sheen sweeping down the wall -->
+  <path d="M120 150 L480 150 L420 350 L180 350 Z" fill="#ffffff" opacity="0.18"/>
+  <g fill="#e0533d">
+    <circle cx="445" cy="170" r="6"/>
+  </g>
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="455" cy="200" r="3"/>
+    <circle cx="430" cy="230" r="2.5"/>
+    <circle cx="465" cy="245" r="2"/>
+  </g>
+</svg>

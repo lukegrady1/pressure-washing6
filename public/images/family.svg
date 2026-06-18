@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 560" role="img" aria-label="The family team behind Knockout Pro Wash">
+  <rect width="700" height="560" fill="#1a4c54"/>
+  <rect y="430" width="700" height="130" fill="#16414a"/>
+  <!-- three figures (family / crew) -->
+  <g>
+    <!-- left -->
+    <circle cx="200" cy="230" r="58" fill="#c5d1c9"/>
+    <path d="M120 560 Q120 380 200 380 Q280 380 280 560 Z" fill="#c5d1c9"/>
+    <!-- center (taller) -->
+    <circle cx="355" cy="200" r="66" fill="#f4f4f4"/>
+    <path d="M265 560 Q265 360 355 360 Q445 360 445 560 Z" fill="#f4f4f4"/>
+    <!-- right -->
+    <circle cx="510" cy="240" r="54" fill="#c5d1c9"/>
+    <path d="M435 560 Q435 395 510 395 Q585 395 585 560 Z" fill="#c5d1c9"/>
+  </g>
+  <!-- accent badge -->
+  <circle cx="610" cy="90" r="42" fill="#e0533d"/>
+  <text x="610" y="98" text-anchor="middle" font-family="Arial Narrow, sans-serif" font-size="30" font-weight="700" fill="#f4f4f4">EST.</text>
+</svg>

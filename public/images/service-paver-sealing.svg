@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Paver sealing illustration">
+  <rect width="600" height="400" fill="#1a4c54"/>
+  <!-- paver grid in perspective -->
+  <g fill="#cf5c45">
+    <g>
+      <rect x="60" y="120" width="110" height="50" rx="4"/>
+      <rect x="180" y="120" width="110" height="50" rx="4"/>
+      <rect x="300" y="120" width="110" height="50" rx="4"/>
+      <rect x="420" y="120" width="110" height="50" rx="4"/>
+    </g>
+    <g>
+      <rect x="40" y="180" width="120" height="60" rx="4"/>
+      <rect x="170" y="180" width="120" height="60" rx="4"/>
+      <rect x="300" y="180" width="120" height="60" rx="4"/>
+      <rect x="430" y="180" width="130" height="60" rx="4"/>
+    </g>
+    <g>
+      <rect x="20" y="250" width="135" height="70" rx="4"/>
+      <rect x="165" y="250" width="135" height="70" rx="4"/>
+      <rect x="310" y="250" width="135" height="70" rx="4"/>
+      <rect x="455" y="250" width="135" height="70" rx="4"/>
+    </g>
+  </g>
+  <!-- wet-look sheen overlay -->
+  <path d="M0 120 L600 120 L600 200 L0 260 Z" fill="#ffffff" opacity="0.16"/>
+  <circle cx="500" cy="90" r="20" fill="#e0533d"/>
+</svg>

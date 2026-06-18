@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+/*
+ * Knockout Pro Wash — brand design system (Tailwind v4)
+ * Theme tokens are defined here in CSS (the v4-native equivalent of
+ * tailwind.config.ts). Every token below becomes a utility class:
+ *   --color-teal-700      -> bg-teal-700 / text-teal-700 / border-teal-700
+ *   --font-display        -> font-display
+ *   --radius-pill         -> rounded-pill
+ *   --animate-marquee     -> animate-marquee
+ */
+@theme {
+  /* ---- Brand palette (exact values from the reference) ---- */
+  --color-teal-900: #01333b; /* darkest teal — logo marks, deep backgrounds */
+  --color-teal-700: #1a4c54; /* PRIMARY — body text, buttons, dark sections  */
+  --color-teal-100: #c5d1c9; /* pale sage — soft alternating backgrounds      */
+
+  --color-brand-red: #e0533d; /* PRIMARY accent — eyebrows, slider handle      */
+  --color-brand-red2: #ed4531; /* hotter red — icon fills, hover states        */
+  --color-brand-brick: #cf5c45; /* muted brick — secondary accent              */
+
+  --color-paper: #f4f4f4; /* off-white page / card background */
+  --color-muted: #69727d; /* muted body copy on light backgrounds */
+  --color-ink: #33373d; /* near-black for fine print */
+
+  /* ---- Typography ---- */
+  --font-display: var(--font-bebas), "Arial Narrow", sans-serif; /* Bebas Neue */
+  --font-body: var(--font-poppins), system-ui, sans-serif; /* Poppins         */
+
+  /* ---- Radii ---- */
+  --radius-pill: 100px;
+  --radius-card: 16px;
+
+  /* ---- Motion ---- */
+  --animate-marquee: marquee 30s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Base layer
+ * ------------------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Default body color is teal-700, NOT black — this is what gives the site
+     its calm, premium feel. */
+  body {
+    @apply bg-white font-body text-teal-700 antialiased;
+  }
+
+  /* Account for the sticky header height when jumping to anchors. */
+  :target {
+    scroll-margin-top: 6rem;
+  }
+
+  ::selection {
+    background-color: var(--color-brand-red);
+    color: var(--color-paper);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Reusable component / utility classes
+ * Groups repeated utility patterns rather than copy-pasting long strings.
+ * ------------------------------------------------------------------------- */
+@layer components {
+  /* Centered content column shared by every section. */
+  .container-site {
+    @apply mx-auto w-full max-w-[1200px] px-6;
+  }
+
+  /* Standard generous vertical rhythm for full-width sections. */
+  .section-y {
+    padding-block: clamp(64px, 10vw, 120px);
+  }
+
+  /* Eyebrow / kicker label. */
+  .eyebrow {
+    @apply inline-flex items-center gap-2 font-body text-[14px] font-semibold uppercase tracking-[0.12em] text-brand-red;
+  }
+
+  .eyebrow::before {
+    content: "";
+    @apply inline-block h-px w-7 bg-brand-red;
+  }
+
+  /* Display headings: Bebas Neue with a touch of tracking so it breathes. */
+  .h1-hero {
+    @apply font-display text-[clamp(48px,7vw,65px)] leading-[1.14] tracking-[0.01em];
+  }
+
+  .h2-super {
+    @apply font-display text-[clamp(44px,9vw,97px)] leading-[1.0] tracking-[0.01em];
+  }
+
+  .h3-card {
+    @apply font-display text-[clamp(24px,3vw,34px)] leading-[1.1] tracking-[0.01em];
+  }
+
+  /* Footer link hover treatment. */
+  .footer-link {
+    @apply text-teal-100/80 transition-colors hover:text-brand-red;
+  }
+
+  /* Form fields (estimate form). */
+  .form-input {
+    @apply w-full rounded-[10px] border border-teal-100 bg-white px-4 py-3 font-body text-[16px] text-teal-700 outline-none transition-colors placeholder:text-muted/60 focus:border-brand-red focus:ring-2 focus:ring-brand-red/25;
+  }
+}

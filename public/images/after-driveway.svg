@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Driveway after cleaning">
+  <!-- sky -->
+  <rect width="800" height="600" fill="#c3d2cd"/>
+  <!-- house -->
+  <polygon points="130,110 400,46 670,110" fill="#01333b"/>
+  <rect x="150" y="110" width="500" height="92" fill="#e7ece8"/>
+  <rect x="330" y="150" width="140" height="52" fill="#1a4c54"/>
+  <rect x="190" y="135" width="70" height="45" fill="#c5d1c9"/>
+  <rect x="540" y="135" width="70" height="45" fill="#c5d1c9"/>
+  <!-- lawn -->
+  <rect y="200" width="800" height="400" fill="#4b8268"/>
+  <!-- CLEAN driveway -->
+  <polygon points="330,200 470,200 640,600 160,600" fill="#dde1da"/>
+  <!-- crisp expansion joints -->
+  <g stroke="#b9bfb6" stroke-width="3">
+    <line x1="345" y1="280" x2="455" y2="280"/>
+    <line x1="320" y1="380" x2="480" y2="380"/>
+    <line x1="290" y1="490" x2="510" y2="490"/>
+    <line x1="400" y1="200" x2="400" y2="600"/>
+  </g>
+  <!-- subtle clean sheen -->
+  <polygon points="330,200 380,200 250,600 160,600" fill="#ffffff" opacity="0.18"/>
+</svg>

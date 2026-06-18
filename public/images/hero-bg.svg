@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Darkened clean home exterior at dusk">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03252b"/>
+      <stop offset="1" stop-color="#01333b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.25" r="0.6">
+      <stop offset="0" stop-color="#1a4c54" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#01333b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <!-- distant house silhouettes -->
+  <g fill="#022b32">
+    <polygon points="120,520 360,400 600,520 600,900 120,900"/>
+    <polygon points="980,560 1220,430 1460,560 1460,900 980,900"/>
+  </g>
+  <g fill="#04343c">
+    <rect x="240" y="500" width="220" height="400"/>
+    <rect x="1080" y="540" width="240" height="360"/>
+  </g>
+  <!-- soft ground reflection -->
+  <rect y="780" width="1600" height="120" fill="#02272d"/>
+  <!-- faint scoreboard / ring-rope motif -->
+  <g stroke="#1a4c54" stroke-width="4" opacity="0.35">
+    <line x1="0" y1="180" x2="1600" y2="180"/>
+    <line x1="0" y1="210" x2="1600" y2="210"/>
+  </g>
+</svg>

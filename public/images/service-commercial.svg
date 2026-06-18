@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Commercial cleaning illustration">
+  <rect width="600" height="400" fill="#23565e"/>
+  <!-- storefront block -->
+  <rect x="80" y="110" width="440" height="240" fill="#f4f4f4"/>
+  <rect x="80" y="110" width="440" height="44" fill="#01333b"/>
+  <!-- awning stripes -->
+  <g fill="#e0533d">
+    <rect x="80" y="154" width="55" height="30"/>
+    <rect x="190" y="154" width="55" height="30"/>
+    <rect x="300" y="154" width="55" height="30"/>
+    <rect x="410" y="154" width="55" height="30"/>
+  </g>
+  <!-- big glass window -->
+  <rect x="110" y="210" width="230" height="120" fill="#c5d1c9"/>
+  <!-- door -->
+  <rect x="370" y="210" width="120" height="120" fill="#1a4c54"/>
+  <!-- clean sheen on the glass -->
+  <path d="M120 210 L200 210 L150 330 L110 330 Z" fill="#ffffff" opacity="0.3"/>
+</svg>

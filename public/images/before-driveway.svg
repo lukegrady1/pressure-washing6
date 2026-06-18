@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Driveway before cleaning">
+  <!-- sky -->
+  <rect width="800" height="600" fill="#c3d2cd"/>
+  <!-- house -->
+  <polygon points="130,110 400,46 670,110" fill="#01333b"/>
+  <rect x="150" y="110" width="500" height="92" fill="#e7ece8"/>
+  <rect x="330" y="150" width="140" height="52" fill="#1a4c54"/>
+  <rect x="190" y="135" width="70" height="45" fill="#c5d1c9"/>
+  <rect x="540" y="135" width="70" height="45" fill="#c5d1c9"/>
+  <!-- lawn -->
+  <rect y="200" width="800" height="400" fill="#4b8268"/>
+  <!-- DIRTY driveway -->
+  <polygon points="330,200 470,200 640,600 160,600" fill="#6d7a70"/>
+  <!-- algae / oil staining -->
+  <g fill="#41504594" >
+    <ellipse cx="360" cy="320" rx="70" ry="40"/>
+    <ellipse cx="470" cy="430" rx="110" ry="55"/>
+    <ellipse cx="300" cy="520" rx="120" ry="60"/>
+    <ellipse cx="520" cy="300" rx="40" ry="25"/>
+  </g>
+  <g fill="#2f3a3380">
+    <ellipse cx="420" cy="380" rx="55" ry="30"/>
+    <ellipse cx="380" cy="560" rx="90" ry="40"/>
+  </g>
+</svg>

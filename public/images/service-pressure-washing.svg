@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Pressure washing illustration">
+  <rect width="600" height="400" fill="#1a4c54"/>
+  <rect y="250" width="600" height="150" fill="#163f46"/>
+  <!-- clean swept arc on the ground -->
+  <path d="M120 360 Q300 300 540 360 L540 400 L120 400 Z" fill="#c5d1c9" opacity="0.25"/>
+  <!-- grime still on the left, cleaned on the right -->
+  <rect x="40" y="300" width="180" height="100" fill="#0f3037" opacity="0.6"/>
+  <!-- pressure washer wand -->
+  <g stroke="#f4f4f4" stroke-width="10" stroke-linecap="round" fill="none">
+    <line x1="360" y1="120" x2="430" y2="200"/>
+    <line x1="430" y1="200" x2="470" y2="230"/>
+  </g>
+  <circle cx="360" cy="120" r="22" fill="#e0533d"/>
+  <!-- water fan -->
+  <path d="M470 230 L360 360 L470 360 Z" fill="#c5d1c9" opacity="0.55"/>
+  <g fill="#f4f4f4" opacity="0.85">
+    <circle cx="395" cy="320" r="4"/>
+    <circle cx="420" cy="345" r="3"/>
+    <circle cx="445" cy="300" r="3"/>
+    <circle cx="410" cy="290" r="2.5"/>
+  </g>
+</svg>
